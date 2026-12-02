@@ -1,6 +1,6 @@
 ## Bonjour, je suis Jeanne
 
-Étudiante en Master 2 Entrepreneuriat et Management de Projets à l'IAE Bordeaux. Je cherche un stage de fin d'études de 6 mois à partir de janvier 2027.
+Étudiante en Master 2 Entrepreneuriat et Management de Projets à l'IAE Bordeaux. Je cherche un stage de fin d'études de 6 mois.
 
 Je ne code pas à la main : je construis avec Claude Code et des outils no-code. Je décris, je teste, je corrige.
 
